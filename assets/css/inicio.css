@@ -1,0 +1,68 @@
+.nav {
+  justify-content: center;
+  margin-top: -60px;
+  padding: 30px;
+}
+img {
+  width: 180px;
+  height: 150px;
+  margin-left: 230px;
+  margin-top: -50px;
+  padding: 19px;
+}
+body {
+  background-image: url("../img/Fondo.jpeg");
+}
+header {
+  background-color: rgb(170, 255, 225);
+  border-radius: 30px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.titulo {
+  text-align: center;
+  margin-top: 20px;
+}
+main {
+  text-align: center;
+  margin-left: 40px;
+  margin-right: 40px;
+  border: solid;
+  background-color: honeydew;
+  padding: 20px;
+  margin: 20px;
+}
+.descripcion {
+  margin-left: 50px;
+  margin-right: 50px;
+  margin: 20px;
+  padding: 30px;
+  border: solid;
+  box-shadow: inset;
+  border-radius: 15px;
+  background-color: aliceblue;
+}
+/* CSS Personalizado para ajustar el tamaño */
+.carousel-item {
+  height: 550px; /* Ajusta la altura a tu gusto */
+  min-height: 200px;
+  transition: 2s ease-in-out 0s;
+}
+.carousel-item img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  margin-left: auto;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.card-img-top {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
